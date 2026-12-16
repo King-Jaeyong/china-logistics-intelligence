@@ -1,6 +1,17 @@
 # China Logistics Intelligence
 
-Local weekly and monthly freight briefing builder. Feed it dated observations with a metric, unit, numeric value and source URL. It filters the period, rejects duplicate observations and calculates a median per metric and unit. Markdown links to evidence and JSON retains the observations for review.
+Build weekly and monthly freight briefings from dated, source-linked observations. The local Python tool groups observations by metric and unit, filters the requested period, and exports Markdown and JSON.
+
+## Synthetic demo results
+
+| Period | Median ocean index | Observations |
+| --- | ---: | ---: |
+| Week of 2026-01-05 | 105 points | 2 |
+| January 2026 | 110 points | 3 |
+
+Each output retains the source URL for every observation. [See the synthetic input](examples/observations.json).
+
+## Generate a briefing
 
 ```sh
 python -m unittest -v
