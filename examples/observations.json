@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-01-05",
+    "metric": "Synthetic ocean index",
+    "unit": "points",
+    "value": 100,
+    "source": "https://example.org/"
+  },
+  {
+    "date": "2026-01-08",
+    "metric": "Synthetic ocean index",
+    "unit": "points",
+    "value": 110,
+    "source": "https://example.org/"
+  },
+  {
+    "date": "2026-01-12",
+    "metric": "Synthetic ocean index",
+    "unit": "points",
+    "value": 130,
+    "source": "https://example.org/"
+  }
+]
