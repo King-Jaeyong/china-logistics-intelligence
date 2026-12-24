@@ -20,3 +20,7 @@ python briefing.py monthly 2026-01 examples/observations.json monthly-out
 ```
 
 Samples are synthetic. The tool compiles the facts you supply. It uses no feeds, scheduler, account credentials or live rate quotes. Python 3.10+, standard library only.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
